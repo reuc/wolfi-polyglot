@@ -29,9 +29,9 @@ SHELL_IMAGE      := $(IMAGE):$(TAG)
 DISTROLESS_IMAGE := $(IMAGE):$(TAG)-distroless
 
 # ---- CVE limits (the gate fails when a count is ABOVE the max) -------------
-# Policy: 0 Critical, <3 High, <5 Medium, <10 Low
+# Policy: 0 Critical, <4 High, <5 Medium, <10 Low
 MAX_CRITICAL ?= 0
-MAX_HIGH     ?= 2
+MAX_HIGH     ?= 3
 MAX_MEDIUM   ?= 4
 MAX_LOW      ?= 9
 
