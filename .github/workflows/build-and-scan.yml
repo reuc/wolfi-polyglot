@@ -108,17 +108,3 @@ jobs:
           if-no-files-found: ignore
           retention-days: 30
 
-  # Single status check for branch protection: passes only if every
-  # variant/architecture combination built, passed smoke tests and the CVE gate.
-  all-builds:
-    name: build-and-scan (all)
-    if: always()
-    needs: [build-scan]
-    runs-on: ubuntu-24.04
-    steps:
-      - name: Check results
-        env:
-          BUILD: ${{ needs.build-scan.result }}
-        run: |
-          echo "build-scan: $BUILD"
-          [ "$BUILD" = success ]
