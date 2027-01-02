@@ -27,7 +27,7 @@ RUN set -eux; \
         --repositories-file /etc/apk/repositories \
         wolfi-baselayout \
         ca-certificates-bundle \
-        sqlite-libs=3.55.0-r1 \
+        sqlite-libs=3.55.0-r0 \
         glibc \
         glibc-locale-posix \
         tzdata \
